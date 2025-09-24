@@ -1,0 +1,17 @@
+/* styles.css for Omen Canteen */
+body {
+    font-family: 'Times New Roman', sans-serif;
+    background-color: #eecedf;
+    margin: 0;
+    padding: 0;
+}
+img{
+    max-width: 50%;
+}
+h1{
+    color:#e07e49
+}
+h3{
+    font-family: papyrus;
+}
+/* Add more styles as needed */

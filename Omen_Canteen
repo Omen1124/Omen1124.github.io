@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Di Shiyuan</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>Di Shiyuan</h1>
+        <h3>Self-introduction</h3>
+        <p>My name is Di Shiyuan. I like to eat <a href="https://www.cityu.edu.hk/lt">KFC</a>, watermelon with grapejuice. I enjoy playing badminton and eating snacks.</p>
+        <img src="cat1.jpg" alt="A cute cat">
+        <h3>AC1</h3>
+        <ul>
+            <li>Cheap, very good</li>
+            <li>ratings： 🌟🌟🌟🌟/5</li>
+        </ul>
+        <h3>AC2</h3>
+        <ul>
+            <li>Very expensive</li>
+            <li>ratings： 🌟🌟🌟/5</li>
+        </ul>
+        <h3>AC3</h3>
+        <ul>
+            <li>Bakery very good</li>
+            <li>ratings： 🌟🌟🌟🌟🌟/5</li>
+        </ul>
+    </body>
+</html>
